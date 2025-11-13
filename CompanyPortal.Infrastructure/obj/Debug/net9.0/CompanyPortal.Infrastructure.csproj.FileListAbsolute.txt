@@ -1,0 +1,17 @@
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\bin\Debug\net9.0\CompanyPortal.Infrastructure.deps.json
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\bin\Debug\net9.0\CompanyPortal.Infrastructure.runtimeconfig.json
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\bin\Debug\net9.0\CompanyPortal.Infrastructure.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\bin\Debug\net9.0\CompanyPortal.Infrastructure.pdb
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\bin\Debug\net9.0\CompanyPortal.Domain.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\bin\Debug\net9.0\CompanyPortal.Domain.pdb
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.csproj.AssemblyReference.cache
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.AssemblyInfoInputs.cache
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.AssemblyInfo.cs
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.csproj.CoreCompileInputs.cache
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyP.E3ABBD4C.Up2Date
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\refint\CompanyPortal.Infrastructure.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.pdb
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\CompanyPortal.Infrastructure.genruntimeconfig.cache
+D:\.net 26\CompanyPortal\CompanyPortal.Infrastructure\obj\Debug\net9.0\ref\CompanyPortal.Infrastructure.dll

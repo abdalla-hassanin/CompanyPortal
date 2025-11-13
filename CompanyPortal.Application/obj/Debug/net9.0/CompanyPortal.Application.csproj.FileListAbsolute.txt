@@ -1,0 +1,17 @@
+D:\.net 26\CompanyPortal\CompanyPortal.Application\bin\Debug\net9.0\CompanyPortal.Application.deps.json
+D:\.net 26\CompanyPortal\CompanyPortal.Application\bin\Debug\net9.0\CompanyPortal.Application.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Application\bin\Debug\net9.0\CompanyPortal.Application.pdb
+D:\.net 26\CompanyPortal\CompanyPortal.Application\bin\Debug\net9.0\CompanyPortal.Domain.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Application\bin\Debug\net9.0\CompanyPortal.Infrastructure.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Application\bin\Debug\net9.0\CompanyPortal.Domain.pdb
+D:\.net 26\CompanyPortal\CompanyPortal.Application\bin\Debug\net9.0\CompanyPortal.Infrastructure.pdb
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyPortal.Application.csproj.AssemblyReference.cache
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyPortal.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyPortal.Application.AssemblyInfoInputs.cache
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyPortal.Application.AssemblyInfo.cs
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyPortal.Application.csproj.CoreCompileInputs.cache
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyP.83F3D8BD.Up2Date
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyPortal.Application.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\refint\CompanyPortal.Application.dll
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\CompanyPortal.Application.pdb
+D:\.net 26\CompanyPortal\CompanyPortal.Application\obj\Debug\net9.0\ref\CompanyPortal.Application.dll

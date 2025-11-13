@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CompanyPortal.API.props" />
+</Project>
